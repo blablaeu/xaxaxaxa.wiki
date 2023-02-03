@@ -1,1 +1,1 @@
-coie mari doamne ajuta
+real time update?
